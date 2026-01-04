@@ -1,0 +1,466 @@
+[Script Info]
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 1280
+PlayResY: 720
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,0,2,20,20,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.76,0:00:02.01,Default,,0,0,0,,{\b1}[footsteps]{\b0}
+Dialogue: 1,0:00:02.05,0:00:03.26,Default,,0,0,0,,{\b1}[MAN 1] Pope Sargon,{\b0}
+Dialogue: 1,0:00:03.43,0:00:05.77,Default,,0,0,0,,{\b1}it seems the pilgrimage reached\NMemphis after all!{\b0}
+Dialogue: 1,0:00:05.81,0:00:06.89,Default,,0,0,0,,{\b1}[indistinct chatter]{\b0}
+Dialogue: 1,0:00:07.14,0:00:08.48,Default,,0,0,0,,{\b1}-[MAN 2] Really?\N-[MAN 3] Curse the blasphemers!{\b0}
+Dialogue: 1,0:00:08.52,0:00:10.44,Default,,0,0,0,,{\b1}Why aren’t the inquisitors\Nslowing them down?{\b0}
+Dialogue: 1,0:00:10.48,0:00:13.90,Default,,0,0,0,,{\b1}[MAN 4] Solidarity among their\Ndisciples is growing stronger!{\b0}
+Dialogue: 1,0:00:13.94,0:00:15.90,Default,,0,0,0,,{\b1}-We need Palmia more than ev--\N-[SARGON] Quiet down.{\b0}
+Dialogue: 1,0:00:15.94,0:00:18.07,Default,,0,0,0,,{\b1}I can assure you\Nthere's no need to panic.{\b0}
+Dialogue: 1,0:00:18.11,0:00:21.41,Default,,0,0,0,,{\b1}The Palmian Church has planted\Na mole in their party.{\b0}
+Dialogue: 1,0:00:21.78,0:00:25.03,Default,,0,0,0,,{\b1}Yes, indeed!\NQuite the special one, too!{\b0}
+Dialogue: 1,0:00:25.08,0:00:26.83,Default,,0,0,0,,{\b1}[laughs]{\b0}
+Dialogue: 1,0:00:29.92,0:00:31.92,Default,,0,0,0,,{\b1}[♪ opening theme song playing]{\b0}
+Dialogue: 1,0:02:04.97,0:02:06.68,Default,,0,0,0,,{\b1}[footsteps]{\b0}
+Dialogue: 1,0:02:08.18,0:02:11.35,Default,,0,0,0,,{\b1}[Diana panting]{\b0}
+Dialogue: 1,0:02:11.68,0:02:14.44,Default,,0,0,0,,{\b1}Why’d they have\Nto put it so far up?{\b0}
+Dialogue: 1,0:02:15.19,0:02:18.27,Default,,0,0,0,,{\b1}Holy Gem of Memphis,\NI think I’m dying!{\b0}
+Dialogue: 1,0:02:18.32,0:02:20.82,Default,,0,0,0,,{\b1}We’re almost to the top.\NDeep breaths.{\b0}
+Dialogue: 1,0:02:20.86,0:02:21.90,Default,,0,0,0,,{\b1}Right.{\b0}
+Dialogue: 1,0:02:22.49,0:02:23.53,Default,,0,0,0,,{\b1}[Diana gasps]{\b0}
+Dialogue: 1,0:02:24.07,0:02:27.16,Default,,0,0,0,,{\b1}Are you too tired to go on?\NShall we stop for a quick rest?{\b0}
+Dialogue: 1,0:02:29.28,0:02:30.95,Default,,0,0,0,,{\b1}[in squeaky voice]\NMe? I’m fine, thank you!{\b0}
+Dialogue: 1,0:02:31.00,0:02:32.33,Default,,0,0,0,,{\b1}This is a piece of cake!{\b0}
+Dialogue: 1,0:02:32.37,0:02:34.37,Default,,0,0,0,,{\b1}I can march up\Nthis hill forever!{\b0}
+Dialogue: 1,0:02:34.41,0:02:36.67,Default,,0,0,0,,{\b1}[all panting]{\b0}
+Dialogue: 1,0:02:38.04,0:02:41.34,Default,,0,0,0,,{\b1}Uh, keep up the pace!\NWhat’s taking you so long?{\b0}
+Dialogue: 1,0:02:41.67,0:02:44.97,Default,,0,0,0,,{\b1}You call yourselves members\Nof the distinguished Holy Order?{\b0}
+Dialogue: 1,0:02:45.01,0:02:45.97,Default,,0,0,0,,{\b1}[SCARLET] Uh?{\b0}
+Dialogue: 1,0:02:46.01,0:02:47.43,Default,,0,0,0,,{\b1}Oh, pardon me,{\b0}
+Dialogue: 1,0:02:47.64,0:02:50.14,Default,,0,0,0,,{\b1}you shouldn’t have to witness\Nsuch an unbecoming display.{\b0}
+Dialogue: 1,0:02:50.18,0:02:52.26,Default,,0,0,0,,{\b1}There’s nothing\Nunbecoming about it.{\b0}
+Dialogue: 1,0:02:52.31,0:02:53.64,Default,,0,0,0,,{\b1}Even in heavy platemail,{\b0}
+Dialogue: 1,0:02:53.68,0:02:55.52,Default,,0,0,0,,{\b1}these heroes\Nhave braved the climb{\b0}
+Dialogue: 1,0:02:55.56,0:02:57.19,Default,,0,0,0,,{\b1}and kept watch simultaneously.{\b0}
+Dialogue: 1,0:02:57.23,0:02:59.36,Default,,0,0,0,,{\b1}I know how hard\Nall of them are working.{\b0}
+Dialogue: 1,0:02:59.40,0:03:02.40,Default,,0,0,0,,{\b1}And you’ll always do your best\Nto protect our pilgrimage,{\b0}
+Dialogue: 1,0:03:02.44,0:03:03.65,Default,,0,0,0,,{\b1}right?{\b0}
+Dialogue: 1,0:03:03.90,0:03:04.86,Default,,0,0,0,,{\b1}[all gasp]{\b0}
+Dialogue: 1,0:03:04.90,0:03:06.32,Default,,0,0,0,,{\b1}The lady is so kind!{\b0}
+Dialogue: 1,0:03:06.36,0:03:07.36,Default,,0,0,0,,{\b1}She's a goddess!{\b0}
+Dialogue: 1,0:03:07.41,0:03:09.03,Default,,0,0,0,,{\b1}[KNIGHT] It’s just a hike, boys!{\b0}
+Dialogue: 1,0:03:09.07,0:03:10.57,Default,,0,0,0,,{\b1}Let’s show ‘em\Nwhat we’re made of!{\b0}
+Dialogue: 1,0:03:10.62,0:03:12.49,Default,,0,0,0,,{\b1}[ALL] Yeah!{\b0}
+Dialogue: 1,0:03:12.70,0:03:15.20,Default,,0,0,0,,{\b1}Is someone playing the part\Nof the innocent maiden{\b0}
+Dialogue: 1,0:03:15.25,0:03:17.62,Default,,0,0,0,,{\b1}to get these men to dance\Nin the palm of her hand?{\b0}
+Dialogue: 1,0:03:17.67,0:03:20.54,Default,,0,0,0,,{\b1}I must say, you’re on the way\Nto becoming a proper villainess.{\b0}
+Dialogue: 1,0:03:20.58,0:03:23.67,Default,,0,0,0,,{\b1}And with each day that passes,\Nmy power grows stronger.{\b0}
+Dialogue: 1,0:03:23.71,0:03:25.13,Default,,0,0,0,,{\b1}If you think I’ll always be{\b0}
+Dialogue: 1,0:03:25.17,0:03:26.80,Default,,0,0,0,,{\b1}the pure-hearted Scarlet\Nyou know,{\b0}
+Dialogue: 1,0:03:26.84,0:03:28.09,Default,,0,0,0,,{\b1}you’re sorely mistaken.{\b0}
+Dialogue: 1,0:03:28.14,0:03:29.59,Default,,0,0,0,,{\b1}Do you expect me to believe{\b0}
+Dialogue: 1,0:03:29.64,0:03:32.43,Default,,0,0,0,,{\b1}the Mad Dog Noblewoman\Nwas ever pure of heart?{\b0}
+Dialogue: 1,0:03:32.47,0:03:33.85,Default,,0,0,0,,{\b1}I’ve seen too much, dear.{\b0}
+Dialogue: 1,0:03:33.89,0:03:35.27,Default,,0,0,0,,{\b1}Perhaps, but there’s still much{\b0}
+Dialogue: 1,0:03:35.31,0:03:37.35,Default,,0,0,0,,{\b1}you haven’t seen,\NYour Royal Fineness.{\b0}
+Dialogue: 1,0:03:37.56,0:03:39.52,Default,,0,0,0,,{\b1}I’m sorry, where did you\Nhear that name?{\b0}
+Dialogue: 1,0:03:39.56,0:03:42.19,Default,,0,0,0,,{\b1}Leo spares no detail\Nwhen he describes the ladies{\b0}
+Dialogue: 1,0:03:42.23,0:03:43.98,Default,,0,0,0,,{\b1}who pine for you at every ball.{\b0}
+Dialogue: 1,0:03:44.03,0:03:45.94,Default,,0,0,0,,{\b1}It’s quite the lovely nickname.{\b0}
+Dialogue: 1,0:03:45.99,0:03:47.24,Default,,0,0,0,,{\b1}Damn you, Leo.{\b0}
+Dialogue: 1,0:03:47.28,0:03:48.66,Default,,0,0,0,,{\b1}[DIOS] Oh?{\b0}
+Dialogue: 1,0:03:48.82,0:03:52.24,Default,,0,0,0,,{\b1}Scarlet, I must say,\Nyou look dreadfully pleased{\b0}
+Dialogue: 1,0:03:52.28,0:03:53.95,Default,,0,0,0,,{\b1}to be having a chat\Nwith Prince Julius.{\b0}
+Dialogue: 1,0:03:54.08,0:03:56.83,Default,,0,0,0,,{\b1}It’s as though there’s\Nan extra spring in your step.{\b0}
+Dialogue: 1,0:03:56.87,0:03:58.29,Default,,0,0,0,,{\b1}[Julius chuckles]{\b0}
+Dialogue: 1,0:03:58.33,0:04:00.17,Default,,0,0,0,,{\b1}[Scarlet sighs] And I must say,{\b0}
+Dialogue: 1,0:04:00.21,0:04:02.29,Default,,0,0,0,,{\b1}you’re more athletic\Nthan you look, Sir Dios.{\b0}
+Dialogue: 1,0:04:02.33,0:04:03.42,Default,,0,0,0,,{\b1}Yeah, I know!{\b0}
+Dialogue: 1,0:04:03.88,0:04:06.55,Default,,0,0,0,,{\b1}We elves are used to hiking\Nin the mountains and forests.{\b0}
+Dialogue: 1,0:04:06.59,0:04:09.30,Default,,0,0,0,,{\b1}It’s like I’m running around\Nin my own backyard!{\b0}
+Dialogue: 1,0:04:09.34,0:04:11.14,Default,,0,0,0,,{\b1}[SCARLET]\NConsider me mildly impressed.{\b0}
+Dialogue: 1,0:04:11.18,0:04:12.39,Default,,0,0,0,,{\b1}Just mildly?{\b0}
+Dialogue: 1,0:04:12.43,0:04:15.18,Default,,0,0,0,,{\b1}But how can that be?\NWas your opinion of me{\b0}
+Dialogue: 1,0:04:15.22,0:04:16.85,Default,,0,0,0,,{\b1}just so high\Nit could never improve?{\b0}
+Dialogue: 1,0:04:16.93,0:04:19.23,Default,,0,0,0,,{\b1}Believe that if you wish.{\b0}
+Dialogue: 1,0:04:19.35,0:04:21.06,Default,,0,0,0,,{\b1}[DIOS] Hmm.{\b0}
+Dialogue: 1,0:04:21.11,0:04:22.90,Default,,0,0,0,,{\b1}Oh, that little grin.{\b0}
+Dialogue: 1,0:04:22.94,0:04:24.27,Default,,0,0,0,,{\b1}My heart sings.{\b0}
+Dialogue: 1,0:04:24.77,0:04:27.90,Default,,0,0,0,,{\b1}Still, jokes aside, I beg you.\NGive me a chance!{\b0}
+Dialogue: 1,0:04:27.95,0:04:29.49,Default,,0,0,0,,{\b1}-[fly buzzing]\N-A chance?{\b0}
+Dialogue: 1,0:04:29.57,0:04:32.57,Default,,0,0,0,,{\b1}For me to show you how much\Nhigher this keen elf can fly!{\b0}
+Dialogue: 1,0:04:32.66,0:04:34.83,Default,,0,0,0,,{\b1}You’ll be swooning in no time.{\b0}
+Dialogue: 1,0:04:35.12,0:04:37.00,Default,,0,0,0,,{\b1}[JULIUS] Leo, go on without us.{\b0}
+Dialogue: 1,0:04:37.04,0:04:38.58,Default,,0,0,0,,{\b1}You don’t want\Nto be here for this.{\b0}
+Dialogue: 1,0:04:38.62,0:04:40.41,Default,,0,0,0,,{\b1}-[all gasp]\N-Come, now.{\b0}
+Dialogue: 1,0:04:40.46,0:04:42.38,Default,,0,0,0,,{\b1}What say you be mine... Uh?{\b0}
+Dialogue: 1,0:04:42.42,0:04:43.96,Default,,0,0,0,,{\b1}-Huh?\N-[fly buzzing]{\b0}
+Dialogue: 1,0:04:45.88,0:04:46.84,Default,,0,0,0,,{\b1}Huh?{\b0}
+Dialogue: 1,0:04:47.09,0:04:50.26,Default,,0,0,0,,{\b1}Divine wind,\Nblow with the force of a gale.{\b0}
+Dialogue: 1,0:04:50.30,0:04:51.93,Default,,0,0,0,,{\b1}[Dios screams]{\b0}
+Dialogue: 1,0:04:54.64,0:04:57.81,Default,,0,0,0,,{\b1}-You never do hold back, do you?\N-[Leonardo groans]{\b0}
+Dialogue: 1,0:04:57.85,0:05:00.69,Default,,0,0,0,,{\b1}May the winds of change\Ntransform you entirely.{\b0}
+Dialogue: 1,0:05:02.65,0:05:04.56,Default,,0,0,0,,{\b1}[PARAGAS] Men,\Nassume your positions!{\b0}
+Dialogue: 1,0:05:04.61,0:05:05.57,Default,,0,0,0,,{\b1}[ALL] Sir!{\b0}
+Dialogue: 1,0:05:05.77,0:05:08.40,Default,,0,0,0,,{\b1}The corruption\Nhas built up quite a bit.{\b0}
+Dialogue: 1,0:05:08.44,0:05:10.82,Default,,0,0,0,,{\b1}To think the Holy Gem\Ncould turn this dark{\b0}
+Dialogue: 1,0:05:10.86,0:05:12.49,Default,,0,0,0,,{\b1}in just a year's time.{\b0}
+Dialogue: 1,0:05:13.07,0:05:14.57,Default,,0,0,0,,{\b1}Oh, Scarlet, wait!{\b0}
+Dialogue: 1,0:05:14.62,0:05:16.78,Default,,0,0,0,,{\b1}Those are the saint's\Nchanging quarters!{\b0}
+Dialogue: 1,0:05:18.83,0:05:20.37,Default,,0,0,0,,{\b1}Then it’s the right tent.{\b0}
+Dialogue: 1,0:05:20.41,0:05:21.50,Default,,0,0,0,,{\b1}After all...{\b0}
+Dialogue: 1,0:05:21.91,0:05:25.25,Default,,0,0,0,,{\b1}it’s time. And I happen\Nto be a saint, as well.{\b0}
+Dialogue: 1,0:05:30.05,0:05:31.09,Default,,0,0,0,,{\b1}[LEONARDO] Uh?{\b0}
+Dialogue: 1,0:05:31.30,0:05:33.97,Default,,0,0,0,,{\b1}Saint Scarlet, your clothes\Nare ready to go.{\b0}
+Dialogue: 1,0:05:34.01,0:05:35.64,Default,,0,0,0,,{\b1}Would you please come with me?{\b0}
+Dialogue: 1,0:05:36.14,0:05:38.26,Default,,0,0,0,,{\b1}[Leonardo whimpering]{\b0}
+Dialogue: 1,0:05:38.31,0:05:41.10,Default,,0,0,0,,{\b1}[Leonardo screams]\NFather, Mother,{\b0}
+Dialogue: 1,0:05:41.14,0:05:43.48,Default,,0,0,0,,{\b1}your daughter has\Ngotten herself tangled up{\b0}
+Dialogue: 1,0:05:43.52,0:05:45.23,Default,,0,0,0,,{\b1}in another ludicrous situation!{\b0}
+Dialogue: 1,0:05:45.27,0:05:48.40,Default,,0,0,0,,{\b1}It’s my great honor\Nto help with the purification.{\b0}
+Dialogue: 1,0:05:48.44,0:05:50.28,Default,,0,0,0,,{\b1}The honor is all mine.{\b0}
+Dialogue: 1,0:05:51.65,0:05:52.70,Default,,0,0,0,,{\b1}[LEONARDO] Hold it.{\b0}
+Dialogue: 1,0:05:53.20,0:05:55.41,Default,,0,0,0,,{\b1}What blasphemous game\Nare you playing?{\b0}
+Dialogue: 1,0:05:55.45,0:05:58.41,Default,,0,0,0,,{\b1}I believe an explanation\Nis in order, “Saint Scarlet!”{\b0}
+Dialogue: 1,0:05:58.45,0:06:01.04,Default,,0,0,0,,{\b1}[Julius laughs quietly]\NI’ve had my fun.{\b0}
+Dialogue: 1,0:06:01.08,0:06:03.12,Default,,0,0,0,,{\b1}-You can tell him now.\N-[Scarlet grunts]{\b0}
+Dialogue: 1,0:06:03.46,0:06:07.04,Default,,0,0,0,,{\b1}Most believe the Church of Diana\Nhas but one saint.{\b0}
+Dialogue: 1,0:06:07.42,0:06:09.05,Default,,0,0,0,,{\b1}But in fact, there are two,{\b0}
+Dialogue: 1,0:06:09.34,0:06:12.76,Default,,0,0,0,,{\b1}-Diana and myself.\N-[laughs]{\b0}
+Dialogue: 1,0:06:13.72,0:06:16.51,Default,,0,0,0,,{\b1}[SCARLET] Although we\Nonly publicly admit to one,{\b0}
+Dialogue: 1,0:06:16.55,0:06:19.43,Default,,0,0,0,,{\b1}the protectors of Pallistan\Nhave been a two-person team{\b0}
+Dialogue: 1,0:06:19.47,0:06:21.89,Default,,0,0,0,,{\b1}since Dianism’s\Nthird generation.{\b0}
+Dialogue: 1,0:06:22.18,0:06:24.14,Default,,0,0,0,,{\b1}When the pair reaches the gems,{\b0}
+Dialogue: 1,0:06:24.19,0:06:26.27,Default,,0,0,0,,{\b1}they make use\Nof Chronoa’s blessing.{\b0}
+Dialogue: 1,0:06:26.31,0:06:27.73,Default,,0,0,0,,{\b1}One saint is tasked{\b0}
+Dialogue: 1,0:06:27.77,0:06:30.19,Default,,0,0,0,,{\b1}with removing impurities\Nfrom the Holy Gems,{\b0}
+Dialogue: 1,0:06:30.27,0:06:32.49,Default,,0,0,0,,{\b1}and the other reestablishes\Nthe barrier.{\b0}
+Dialogue: 1,0:06:33.36,0:06:36.87,Default,,0,0,0,,{\b1}With Diana currently unable\Nto reestablish the barrier,{\b0}
+Dialogue: 1,0:06:36.91,0:06:39.24,Default,,0,0,0,,{\b1}the Holy Gem requires\Nmore purification{\b0}
+Dialogue: 1,0:06:39.28,0:06:40.95,Default,,0,0,0,,{\b1}than it does in a normal year.{\b0}
+Dialogue: 1,0:06:40.99,0:06:42.62,Default,,0,0,0,,{\b1}Using Chronoa’s blessing,{\b0}
+Dialogue: 1,0:06:42.66,0:06:44.62,Default,,0,0,0,,{\b1}I will wind back\Nthe hands of time.{\b0}
+Dialogue: 1,0:06:44.96,0:06:47.29,Default,,0,0,0,,{\b1}This will purge\Nthe gems of contaminants{\b0}
+Dialogue: 1,0:06:47.33,0:06:49.71,Default,,0,0,0,,{\b1}and allow the barrier\Nto endure a bit longer.{\b0}
+Dialogue: 1,0:06:49.96,0:06:52.42,Default,,0,0,0,,{\b1}Oh, Chronoa, come to me.{\b0}
+Dialogue: 1,0:06:52.46,0:06:54.46,Default,,0,0,0,,{\b1}Rite of Purification!{\b0}
+Dialogue: 1,0:06:54.84,0:06:58.47,Default,,0,0,0,,{\b1}Sacred shroud,\Ncleanse the impurities!{\b0}
+Dialogue: 1,0:07:00.89,0:07:02.60,Default,,0,0,0,,{\b1}[Diana exclaims]{\b0}
+Dialogue: 1,0:07:03.68,0:07:06.02,Default,,0,0,0,,{\b1}She's wonderful. Truly.{\b0}
+Dialogue: 1,0:07:06.14,0:07:08.61,Default,,0,0,0,,{\b1}Scarlet is quite the show-woman,\Nisn’t she?{\b0}
+Dialogue: 1,0:07:08.65,0:07:09.98,Default,,0,0,0,,{\b1}She’s doing what she must.{\b0}
+Dialogue: 1,0:07:10.02,0:07:11.98,Default,,0,0,0,,{\b1}The costume she’s wearing\Nprotects her{\b0}
+Dialogue: 1,0:07:12.02,0:07:13.61,Default,,0,0,0,,{\b1}from the corrupted Holy Gem.{\b0}
+Dialogue: 1,0:07:13.65,0:07:15.07,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:07:23.91,0:07:26.04,Default,,0,0,0,,{\b1}Reverse time.{\b0}
+Dialogue: 1,0:07:38.72,0:07:40.84,Default,,0,0,0,,{\b1}[JULIUS] Each of Chronoa’s\Nblessings is a gift,{\b0}
+Dialogue: 1,0:07:40.89,0:07:44.43,Default,,0,0,0,,{\b1}but the power to reverse time\Nis especially rare and vital.{\b0}
+Dialogue: 1,0:07:44.47,0:07:45.68,Default,,0,0,0,,{\b1}Which is why,{\b0}
+Dialogue: 1,0:07:45.72,0:07:48.14,Default,,0,0,0,,{\b1}to keep our neighboring realms\Nin the dark,{\b0}
+Dialogue: 1,0:07:48.19,0:07:51.52,Default,,0,0,0,,{\b1}the royal family hid the fact\Nthat your sister is a saint.{\b0}
+Dialogue: 1,0:07:51.56,0:07:52.73,Default,,0,0,0,,{\b1}Oh, I see.{\b0}
+Dialogue: 1,0:07:52.98,0:07:55.78,Default,,0,0,0,,{\b1}Now that you mention it,\Nthat answers some questions.{\b0}
+Dialogue: 1,0:07:55.94,0:07:58.90,Default,,0,0,0,,{\b1}It explains why my sister,\Nthe “Mad Dog Noblewoman,”{\b0}
+Dialogue: 1,0:07:58.95,0:08:00.41,Default,,0,0,0,,{\b1}was betrothed to Prince Kyle.{\b0}
+Dialogue: 1,0:08:00.62,0:08:02.70,Default,,0,0,0,,{\b1}And also why you have been\Nso diligent{\b0}
+Dialogue: 1,0:08:02.74,0:08:04.70,Default,,0,0,0,,{\b1}about keeping close ties\Nwith her.{\b0}
+Dialogue: 1,0:08:06.08,0:08:09.17,Default,,0,0,0,,{\b1}If that were my reason\Nfor keeping Scarlet close,{\b0}
+Dialogue: 1,0:08:09.21,0:08:11.92,Default,,0,0,0,,{\b1}-would it displease you?\N-No, of course not.{\b0}
+Dialogue: 1,0:08:12.00,0:08:13.13,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:08:13.17,0:08:14.30,Default,,0,0,0,,{\b1}[JULIUS] Hm.{\b0}
+Dialogue: 1,0:08:18.80,0:08:21.47,Default,,0,0,0,,{\b1}[PARAGAS] The next Holy Gem\Nis up north, in Snowind.{\b0}
+Dialogue: 1,0:08:21.51,0:08:23.68,Default,,0,0,0,,{\b1}We'll set off as soon as\Nwe descend the mountain.{\b0}
+Dialogue: 1,0:08:23.72,0:08:24.93,Default,,0,0,0,,{\b1}[ALL] Sir!{\b0}
+Dialogue: 1,0:08:26.22,0:08:28.23,Default,,0,0,0,,{\b1}You were so amazing out there!{\b0}
+Dialogue: 1,0:08:28.27,0:08:29.56,Default,,0,0,0,,{\b1}I’ll help you get changed!{\b0}
+Dialogue: 1,0:08:29.60,0:08:31.15,Default,,0,0,0,,{\b1}[SCARLET]\NIn a moment, thank you.{\b0}
+Dialogue: 1,0:08:32.02,0:08:33.11,Default,,0,0,0,,{\b1}[gasps]{\b0}
+Dialogue: 1,0:08:33.61,0:08:35.82,Default,,0,0,0,,{\b1}-Is something the matter, dear?\N-Uh?{\b0}
+Dialogue: 1,0:08:37.24,0:08:39.32,Default,,0,0,0,,{\b1}I can’t help but feel guilty.{\b0}
+Dialogue: 1,0:08:39.36,0:08:41.57,Default,,0,0,0,,{\b1}You’re the one\Nout there doing it all{\b0}
+Dialogue: 1,0:08:41.61,0:08:43.91,Default,,0,0,0,,{\b1}and I haven’t done\None single thing this year.{\b0}
+Dialogue: 1,0:08:43.95,0:08:45.28,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:08:46.58,0:08:47.95,Default,,0,0,0,,{\b1}[SCARLET] I swear to you,{\b0}
+Dialogue: 1,0:08:48.00,0:08:51.12,Default,,0,0,0,,{\b1}I will do everything I can\Nto restore your powers.{\b0}
+Dialogue: 1,0:08:51.54,0:08:53.21,Default,,0,0,0,,{\b1}You’re going to be all right.{\b0}
+Dialogue: 1,0:08:53.25,0:08:56.42,Default,,0,0,0,,{\b1}I look forward to\Nnext year’s trip, Saint Sanya.{\b0}
+Dialogue: 1,0:08:56.46,0:08:58.34,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:09:16.98,0:09:19.61,Default,,0,0,0,,{\b1}-[electronic device ringing]\N-Uh? Yes, Sigurd?{\b0}
+Dialogue: 1,0:09:20.19,0:09:21.61,Default,,0,0,0,,{\b1}[SIGURD] I have a report.{\b0}
+Dialogue: 1,0:09:21.70,0:09:24.53,Default,,0,0,0,,{\b1}There’s a mole inside\Nthe pilgrimage party.{\b0}
+Dialogue: 1,0:09:24.99,0:09:27.87,Default,,0,0,0,,{\b1}We have yet to identify\Nwho the traitor is.{\b0}
+Dialogue: 1,0:09:27.95,0:09:30.12,Default,,0,0,0,,{\b1}And there may be more than one.{\b0}
+Dialogue: 1,0:09:32.25,0:09:34.33,Default,,0,0,0,,{\b1}-[LEONARDO] Prince Julius?\N-[JULIUS] Mm?{\b0}
+Dialogue: 1,0:09:36.04,0:09:39.01,Default,,0,0,0,,{\b1}Sorry, I was just thinking\Nabout how chilly it is.{\b0}
+Dialogue: 1,0:09:39.05,0:09:43.18,Default,,0,0,0,,{\b1}Well, yes. Snowind is known\Nfor its year-round winter.{\b0}
+Dialogue: 1,0:09:43.43,0:09:46.97,Default,,0,0,0,,{\b1}I had forgotten that your sister\Nwas so averse to the cold.{\b0}
+Dialogue: 1,0:09:47.80,0:09:49.52,Default,,0,0,0,,{\b1}[SCARLET] What’s the fun\Nof having a melee{\b0}
+Dialogue: 1,0:09:49.56,0:09:52.64,Default,,0,0,0,,{\b1}when your hands are so chilled\Nyou can’t even feel the slams?{\b0}
+Dialogue: 1,0:09:52.68,0:09:54.44,Default,,0,0,0,,{\b1}-[Leonardo groans]\N-Please, try to bear it{\b0}
+Dialogue: 1,0:09:54.48,0:09:56.15,Default,,0,0,0,,{\b1}till we reach the lord's manor.{\b0}
+Dialogue: 1,0:09:56.19,0:09:57.48,Default,,0,0,0,,{\b1}Just like every year,{\b0}
+Dialogue: 1,0:09:57.65,0:10:00.53,Default,,0,0,0,,{\b1}I’m sure the welcome will be\Noppressively effusive.{\b0}
+Dialogue: 1,0:10:07.70,0:10:09.62,Default,,0,0,0,,{\b1}I don’t know them like you do,{\b0}
+Dialogue: 1,0:10:09.66,0:10:12.83,Default,,0,0,0,,{\b1}but we don’t seem to be\Nvery welcome here at all.{\b0}
+Dialogue: 1,0:10:13.25,0:10:15.25,Default,,0,0,0,,{\b1}Is something wrong,\NCount Padrack?{\b0}
+Dialogue: 1,0:10:15.50,0:10:17.25,Default,,0,0,0,,{\b1}What is the meaning of this?{\b0}
+Dialogue: 1,0:10:17.84,0:10:19.17,Default,,0,0,0,,{\b1}Well, well.{\b0}
+Dialogue: 1,0:10:19.21,0:10:21.67,Default,,0,0,0,,{\b1}You seem to be unaware\Nyou’ve been deceived.{\b0}
+Dialogue: 1,0:10:21.71,0:10:24.55,Default,,0,0,0,,{\b1}There’s a nefarious witch\Nhiding in your ranks,{\b0}
+Dialogue: 1,0:10:24.59,0:10:26.72,Default,,0,0,0,,{\b1}and the liar has tricked you\Ninto thinking she’s a saint!{\b0}
+Dialogue: 1,0:10:26.76,0:10:27.72,Default,,0,0,0,,{\b1}[all gasp]{\b0}
+Dialogue: 1,0:10:27.76,0:10:29.26,Default,,0,0,0,,{\b1}How dare you speak ill of her!{\b0}
+Dialogue: 1,0:10:29.31,0:10:31.10,Default,,0,0,0,,{\b1}You will address her\Nas “saint!”{\b0}
+Dialogue: 1,0:10:31.14,0:10:33.06,Default,,0,0,0,,{\b1}That girl is no more a saint{\b0}
+Dialogue: 1,0:10:33.10,0:10:35.02,Default,,0,0,0,,{\b1}than this journey\Nof yours is sacred!{\b0}
+Dialogue: 1,0:10:35.06,0:10:37.73,Default,,0,0,0,,{\b1}I know you’ve been using this\Nholy land pilgrimage{\b0}
+Dialogue: 1,0:10:37.77,0:10:40.48,Default,,0,0,0,,{\b1}to extort money from cities\Nall over the kingdom!{\b0}
+Dialogue: 1,0:10:40.52,0:10:42.86,Default,,0,0,0,,{\b1}But your little show is over!{\b0}
+Dialogue: 1,0:10:42.90,0:10:44.19,Default,,0,0,0,,{\b1}If you want my fortune,{\b0}
+Dialogue: 1,0:10:44.24,0:10:46.49,Default,,0,0,0,,{\b1}you’re going to have\Nto come and take it!{\b0}
+Dialogue: 1,0:10:47.82,0:10:49.08,Default,,0,0,0,,{\b1}You misunderstand.{\b0}
+Dialogue: 1,0:10:49.33,0:10:52.25,Default,,0,0,0,,{\b1}We only request goods for\Nthe pilgrimage, nothing more.{\b0}
+Dialogue: 1,0:10:52.29,0:10:53.75,Default,,0,0,0,,{\b1}[LEONARDO] Count Padrack,{\b0}
+Dialogue: 1,0:10:54.08,0:10:55.96,Default,,0,0,0,,{\b1}this “fortune” you refer to{\b0}
+Dialogue: 1,0:10:56.00,0:10:59.17,Default,,0,0,0,,{\b1}is a tax paid by the people\Nto help maintain your state.{\b0}
+Dialogue: 1,0:10:59.21,0:11:01.46,Default,,0,0,0,,{\b1}It is not yours to claim.{\b0}
+Dialogue: 1,0:11:01.75,0:11:03.13,Default,,0,0,0,,{\b1}You know as well as I do{\b0}
+Dialogue: 1,0:11:03.17,0:11:05.92,Default,,0,0,0,,{\b1}the consequences of delaying\Nthe Rite of Purification.{\b0}
+Dialogue: 1,0:11:05.97,0:11:08.05,Default,,0,0,0,,{\b1}History tells us\Nwhat hell awaits.{\b0}
+Dialogue: 1,0:11:08.09,0:11:10.68,Default,,0,0,0,,{\b1}Our kingdom,\Nburned to the ground.{\b0}
+Dialogue: 1,0:11:11.31,0:11:13.81,Default,,0,0,0,,{\b1}Problems of the past\Ndon’t concern us.{\b0}
+Dialogue: 1,0:11:14.10,0:11:16.73,Default,,0,0,0,,{\b1}No longer must we appease\Nyour false idol,{\b0}
+Dialogue: 1,0:11:16.77,0:11:19.69,Default,,0,0,0,,{\b1}for we now have the protection\Nof a true goddess.{\b0}
+Dialogue: 1,0:11:19.73,0:11:22.07,Default,,0,0,0,,{\b1}Who is this “goddess?”{\b0}
+Dialogue: 1,0:11:22.11,0:11:23.40,Default,,0,0,0,,{\b1}Let me show you!{\b0}
+Dialogue: 1,0:11:23.44,0:11:27.24,Default,,0,0,0,,{\b1}Behold, the new guardian angel\Nof Pallistan.{\b0}
+Dialogue: 1,0:11:27.28,0:11:28.28,Default,,0,0,0,,{\b1}-[spears clank]\N-[boots thud]{\b0}
+Dialogue: 1,0:11:28.62,0:11:31.20,Default,,0,0,0,,{\b1}[PADRACK] A Palmian blessing\Nfrom the heavens...{\b0}
+Dialogue: 1,0:11:31.24,0:11:32.37,Default,,0,0,0,,{\b1}Our Saint,{\b0}
+Dialogue: 1,0:11:32.41,0:11:35.91,Default,,0,0,0,,{\b1}-Terenezza Hopkins!\N-[Terenezza giggles]{\b0}
+Dialogue: 1,0:11:39.08,0:11:41.63,Default,,0,0,0,,{\b1}Oh, how I have waited\Nfor this moment.{\b0}
+Dialogue: 1,0:11:41.67,0:11:43.67,Default,,0,0,0,,{\b1}We meet again,\NScarlet the Villainess.{\b0}
+Dialogue: 1,0:11:44.01,0:11:46.22,Default,,0,0,0,,{\b1}How long has it been, Terenezza,{\b0}
+Dialogue: 1,0:11:46.26,0:11:47.97,Default,,0,0,0,,{\b1}since I made you\Nsquawk like a bird{\b0}
+Dialogue: 1,0:11:48.01,0:11:49.14,Default,,0,0,0,,{\b1}at Prince Kyle’s soiree?{\b0}
+Dialogue: 1,0:11:49.59,0:11:51.76,Default,,0,0,0,,{\b1}You’ll pay for making\Na fool of me!{\b0}
+Dialogue: 1,0:11:51.80,0:11:53.60,Default,,0,0,0,,{\b1}-You hateful trollop!\N-[SCARLET] Hm?{\b0}
+Dialogue: 1,0:11:53.64,0:11:55.10,Default,,0,0,0,,{\b1}And who the hell are you?{\b0}
+Dialogue: 1,0:11:55.14,0:11:57.77,Default,,0,0,0,,{\b1}That’s Pope Sargon’s son,\Nhe was at the soiree.{\b0}
+Dialogue: 1,0:11:57.81,0:11:59.14,Default,,0,0,0,,{\b1}One of the many noblemen{\b0}
+Dialogue: 1,0:11:59.19,0:12:00.86,Default,,0,0,0,,{\b1}you brought\Nto justice that night.{\b0}
+Dialogue: 1,0:12:00.90,0:12:01.86,Default,,0,0,0,,{\b1}[SCARLET] Hm.{\b0}
+Dialogue: 1,0:12:02.19,0:12:03.94,Default,,0,0,0,,{\b1}I’d have forgotten him too,\Nif I were you.{\b0}
+Dialogue: 1,0:12:03.98,0:12:06.40,Default,,0,0,0,,{\b1}For the son of a Pope,\Nhe’s incredibly easy to miss.{\b0}
+Dialogue: 1,0:12:06.44,0:12:09.15,Default,,0,0,0,,{\b1}You do know I’m standing\Nright in front of you, right?{\b0}
+Dialogue: 1,0:12:09.20,0:12:10.28,Default,,0,0,0,,{\b1}Oh, gracious.{\b0}
+Dialogue: 1,0:12:10.41,0:12:12.58,Default,,0,0,0,,{\b1}You look as though\Nyou’re about to cry.{\b0}
+Dialogue: 1,0:12:12.62,0:12:16.00,Default,,0,0,0,,{\b1}May I kindly offer you a fist\Nin place of a handkerchief, sir?{\b0}
+Dialogue: 1,0:12:16.04,0:12:16.95,Default,,0,0,0,,{\b1}[grunts]{\b0}
+Dialogue: 1,0:12:17.37,0:12:19.87,Default,,0,0,0,,{\b1}[Terenezza grunts]\NWhat’s everyone dawdling for?{\b0}
+Dialogue: 1,0:12:19.92,0:12:22.13,Default,,0,0,0,,{\b1}I've had enough of this farce!{\b0}
+Dialogue: 1,0:12:23.71,0:12:25.30,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:12:30.93,0:12:32.47,Default,,0,0,0,,{\b1}-[men moaning]\N-[TERENEZZA] Hello, gentlemen!{\b0}
+Dialogue: 1,0:12:32.51,0:12:35.81,Default,,0,0,0,,{\b1}You’ll do just anything\Nfor your saint, won’t you?{\b0}
+Dialogue: 1,0:12:35.85,0:12:37.93,Default,,0,0,0,,{\b1}Yes, of course we will!{\b0}
+Dialogue: 1,0:12:37.98,0:12:39.48,Default,,0,0,0,,{\b1}Saint Terenezza!{\b0}
+Dialogue: 1,0:12:39.52,0:12:40.52,Default,,0,0,0,,{\b1}[Julius grunts]{\b0}
+Dialogue: 1,0:12:40.60,0:12:41.98,Default,,0,0,0,,{\b1}[JULIUS] Don't breathe in\Nthat powder!{\b0}
+Dialogue: 1,0:12:42.02,0:12:43.48,Default,,0,0,0,,{\b1}She’ll make you her thrall!{\b0}
+Dialogue: 1,0:12:43.52,0:12:46.77,Default,,0,0,0,,{\b1}So, what do you think\Nof my powerful Charm blessing?{\b0}
+Dialogue: 1,0:12:46.82,0:12:48.19,Default,,0,0,0,,{\b1}[SCARLET] I take it this is how{\b0}
+Dialogue: 1,0:12:48.24,0:12:50.36,Default,,0,0,0,,{\b1}you manipulated\NPrince Kyle as well?{\b0}
+Dialogue: 1,0:12:50.40,0:12:51.74,Default,,0,0,0,,{\b1}[TERENEZZA] Yes indeed!{\b0}
+Dialogue: 1,0:12:51.78,0:12:53.78,Default,,0,0,0,,{\b1}[SCARLET]\NPrince Kyle was an idiot,{\b0}
+Dialogue: 1,0:12:53.82,0:12:55.08,Default,,0,0,0,,{\b1}that much is certain.{\b0}
+Dialogue: 1,0:12:55.12,0:12:57.45,Default,,0,0,0,,{\b1}But even he\Nwouldn’t be stupid enough{\b0}
+Dialogue: 1,0:12:57.50,0:12:58.62,Default,,0,0,0,,{\b1}to break his engagement{\b0}
+Dialogue: 1,0:12:58.66,0:13:00.37,Default,,0,0,0,,{\b1}in front of every noble\Nin the city.{\b0}
+Dialogue: 1,0:13:00.46,0:13:03.33,Default,,0,0,0,,{\b1}I was confused\Nbut this explains everything.{\b0}
+Dialogue: 1,0:13:03.38,0:13:05.59,Default,,0,0,0,,{\b1}My, what a frightful expression!{\b0}
+Dialogue: 1,0:13:05.88,0:13:08.63,Default,,0,0,0,,{\b1}Could it be,\Nthough you beat him to a pulp,{\b0}
+Dialogue: 1,0:13:08.67,0:13:10.76,Default,,0,0,0,,{\b1}-you truly did love him?\N-What?{\b0}
+Dialogue: 1,0:13:11.13,0:13:15.01,Default,,0,0,0,,{\b1}Goodness, that must've been\Njust awful. I’m so sorry.{\b0}
+Dialogue: 1,0:13:15.05,0:13:18.48,Default,,0,0,0,,{\b1}No, wait. Come to think of it,\NI’m not sorry at all.{\b0}
+Dialogue: 1,0:13:18.52,0:13:20.02,Default,,0,0,0,,{\b1}Let me try that again.{\b0}
+Dialogue: 1,0:13:20.06,0:13:21.23,Default,,0,0,0,,{\b1}[laughs]{\b0}
+Dialogue: 1,0:13:21.27,0:13:23.56,Default,,0,0,0,,{\b1}It serves you right,\Nyou nasty brutess!{\b0}
+Dialogue: 1,0:13:23.77,0:13:26.94,Default,,0,0,0,,{\b1}Now watch me make\Nall these men my pets!{\b0}
+Dialogue: 1,0:13:27.15,0:13:28.53,Default,,0,0,0,,{\b1}Question for you,{\b0}
+Dialogue: 1,0:13:28.57,0:13:30.61,Default,,0,0,0,,{\b1}your blessing doesn’t work\Non women, right?{\b0}
+Dialogue: 1,0:13:30.69,0:13:32.11,Default,,0,0,0,,{\b1}Well, of course not!{\b0}
+Dialogue: 1,0:13:32.15,0:13:34.62,Default,,0,0,0,,{\b1}What could I possibly gain\Nby charming a woman?{\b0}
+Dialogue: 1,0:13:34.66,0:13:35.91,Default,,0,0,0,,{\b1}[SCARLET] I don’t know.{\b0}
+Dialogue: 1,0:13:35.95,0:13:37.99,Default,,0,0,0,,{\b1}It’s just that,\Nwhen I see your face,{\b0}
+Dialogue: 1,0:13:38.03,0:13:40.12,Default,,0,0,0,,{\b1}and when I hear\Nthat sweet voice...{\b0}
+Dialogue: 1,0:13:41.33,0:13:43.75,Default,,0,0,0,,{\b1}It makes me feel so alive.{\b0}
+Dialogue: 1,0:13:43.87,0:13:45.17,Default,,0,0,0,,{\b1}Dream with me,{\b0}
+Dialogue: 1,0:13:45.21,0:13:47.75,Default,,0,0,0,,{\b1}the full weight\Nof my rock-hard fist{\b0}
+Dialogue: 1,0:13:47.80,0:13:50.05,Default,,0,0,0,,{\b1}slamming into\Nyour succulent cheek.{\b0}
+Dialogue: 1,0:13:50.38,0:13:53.55,Default,,0,0,0,,{\b1}Be still, my heart!\NI can’t contain my excitement!{\b0}
+Dialogue: 1,0:13:53.59,0:13:56.05,Default,,0,0,0,,{\b1}[grunting] Kill her!{\b0}
+Dialogue: 1,0:13:56.10,0:13:59.10,Default,,0,0,0,,{\b1}I don't care what happens\Nto the others!{\b0}
+Dialogue: 1,0:13:59.35,0:14:01.06,Default,,0,0,0,,{\b1}[MEN] Anything for you, my lady!{\b0}
+Dialogue: 1,0:14:01.10,0:14:03.02,Default,,0,0,0,,{\b1}Sweet repose,\Ndraw those before me{\b0}
+Dialogue: 1,0:14:03.06,0:14:04.48,Default,,0,0,0,,{\b1}-into peaceful slumber.\N-[LASSEN] Serene stillness.{\b0}
+Dialogue: 1,0:14:04.52,0:14:07.23,Default,,0,0,0,,{\b1}Banish her spoken words\Nto oblivion, now!{\b0}
+Dialogue: 1,0:14:08.90,0:14:10.78,Default,,0,0,0,,{\b1}[SCARLET]\NWas that a silence spell?{\b0}
+Dialogue: 1,0:14:10.82,0:14:13.24,Default,,0,0,0,,{\b1}Your devilish tricks\Nwon’t work on us again!{\b0}
+Dialogue: 1,0:14:13.28,0:14:14.78,Default,,0,0,0,,{\b1}Get ready, and, cast!{\b0}
+Dialogue: 1,0:14:14.99,0:14:18.49,Default,,0,0,0,,{\b1}[MEN] Iron chains, come forth\Nand ensnare the wicked!{\b0}
+Dialogue: 1,0:14:21.37,0:14:23.29,Default,,0,0,0,,{\b1}After seeing\Nwhat you were capable of,{\b0}
+Dialogue: 1,0:14:23.33,0:14:26.04,Default,,0,0,0,,{\b1}I came with some countermeasures\Nto level the playing field!{\b0}
+Dialogue: 1,0:14:26.54,0:14:29.17,Default,,0,0,0,,{\b1}[SCARLET] As someone who uses\Nher body as a weapon,{\b0}
+Dialogue: 1,0:14:29.21,0:14:30.67,Default,,0,0,0,,{\b1}there is nothing I fear more{\b0}
+Dialogue: 1,0:14:30.71,0:14:33.26,Default,,0,0,0,,{\b1}than being immobilized\Non the battlefield.{\b0}
+Dialogue: 1,0:14:33.55,0:14:34.72,Default,,0,0,0,,{\b1}But you see,{\b0}
+Dialogue: 1,0:14:34.97,0:14:38.35,Default,,0,0,0,,{\b1}I'm aware of my vulnerabilities\Nand came prepared.{\b0}
+Dialogue: 1,0:14:38.39,0:14:39.72,Default,,0,0,0,,{\b1}Word of advice,{\b0}
+Dialogue: 1,0:14:39.76,0:14:42.64,Default,,0,0,0,,{\b1}make sure your foe\Ncan’t counter your counter.{\b0}
+Dialogue: 1,0:14:43.64,0:14:44.64,Default,,0,0,0,,{\b1}[gasps]{\b0}
+Dialogue: 1,0:14:45.10,0:14:48.06,Default,,0,0,0,,{\b1}[SCARLET] To nullify any spells\Ncast to restrain me,{\b0}
+Dialogue: 1,0:14:48.11,0:14:49.77,Default,,0,0,0,,{\b1}I accessorized.{\b0}
+Dialogue: 1,0:14:51.19,0:14:53.44,Default,,0,0,0,,{\b1}-[Lassen grunts]\N-[men grunting]{\b0}
+Dialogue: 1,0:15:12.55,0:15:13.76,Default,,0,0,0,,{\b1}Oh! Oh, dear!{\b0}
+Dialogue: 1,0:15:13.84,0:15:16.01,Default,,0,0,0,,{\b1}Don’t let her\Nget any closer to me!{\b0}
+Dialogue: 1,0:15:16.05,0:15:17.84,Default,,0,0,0,,{\b1}Would you stop whining already?{\b0}
+Dialogue: 1,0:15:17.97,0:15:20.18,Default,,0,0,0,,{\b1}I’m here to protect you,\Njust calm down.{\b0}
+Dialogue: 1,0:15:20.47,0:15:22.68,Default,,0,0,0,,{\b1}I’m not just any inquisitor,\Nyou know.{\b0}
+Dialogue: 1,0:15:22.93,0:15:25.98,Default,,0,0,0,,{\b1}I’m Isabella the Disciplinarian!{\b0}
+Dialogue: 1,0:15:28.10,0:15:30.44,Default,,0,0,0,,{\b1}You should worry\Nabout protecting yourself.{\b0}
+Dialogue: 1,0:15:33.82,0:15:35.69,Default,,0,0,0,,{\b1}[grunting]{\b0}
+Dialogue: 1,0:15:36.45,0:15:38.11,Default,,0,0,0,,{\b1}[Terenezza whimpers]{\b0}
+Dialogue: 1,0:15:40.03,0:15:41.28,Default,,0,0,0,,{\b1}[gasps]{\b0}
+Dialogue: 1,0:15:41.33,0:15:43.12,Default,,0,0,0,,{\b1}Hello again, you bitch.{\b0}
+Dialogue: 1,0:15:43.16,0:15:45.54,Default,,0,0,0,,{\b1}What a fool I was,\Nnot to flatten your face.{\b0}
+Dialogue: 1,0:15:48.21,0:15:49.63,Default,,0,0,0,,{\b1}[thumps]{\b0}
+Dialogue: 1,0:15:50.38,0:15:51.42,Default,,0,0,0,,{\b1}[gasps]{\b0}
+Dialogue: 1,0:15:52.88,0:15:55.76,Default,,0,0,0,,{\b1}Recognize this power?\NYou know it well.{\b0}
+Dialogue: 1,0:15:55.96,0:15:58.09,Default,,0,0,0,,{\b1}-[SCARLET] Saint Diana's...\N-[Diana yelps]{\b0}
+Dialogue: 1,0:15:58.38,0:16:01.10,Default,,0,0,0,,{\b1}[DIOS] All right, ladies,\Nlet’s all just settle down.{\b0}
+Dialogue: 1,0:16:01.14,0:16:03.93,Default,,0,0,0,,{\b1}Goodness, you’re even\Ncrazier than I imagined.{\b0}
+Dialogue: 1,0:16:03.97,0:16:06.48,Default,,0,0,0,,{\b1}[PARAGAS] Dios, you fool.\NWhat are you doing?{\b0}
+Dialogue: 1,0:16:06.68,0:16:08.69,Default,,0,0,0,,{\b1}Well, I was planning{\b0}
+Dialogue: 1,0:16:08.73,0:16:10.48,Default,,0,0,0,,{\b1}on keeping my nose\Nout of this one,{\b0}
+Dialogue: 1,0:16:10.52,0:16:11.81,Default,,0,0,0,,{\b1}but I’ll be in deep{\b0}
+Dialogue: 1,0:16:11.86,0:16:13.98,Default,,0,0,0,,{\b1}if I let anything happen\Nto Terenezza.{\b0}
+Dialogue: 1,0:16:14.15,0:16:16.78,Default,,0,0,0,,{\b1}I’m a spy\Nfor the Palmian church.{\b0}
+Dialogue: 1,0:16:16.82,0:16:19.03,Default,,0,0,0,,{\b1}One of their inquisitors,\Nin fact.{\b0}
+Dialogue: 1,0:16:19.07,0:16:20.99,Default,,0,0,0,,{\b1}-[Paragas grunts]\N-[KNIGHT] Traitor.{\b0}
+Dialogue: 1,0:16:23.24,0:16:25.79,Default,,0,0,0,,{\b1}[DIOS] Now let me propose\Na little trade,{\b0}
+Dialogue: 1,0:16:25.83,0:16:27.12,Default,,0,0,0,,{\b1}a saint for a saint!{\b0}
+Dialogue: 1,0:16:27.16,0:16:29.12,Default,,0,0,0,,{\b1}[PARAGAS] We do not negotiate\Nwith terrorists!{\b0}
+Dialogue: 1,0:16:29.16,0:16:32.04,Default,,0,0,0,,{\b1}[DIOS] Pity. You see,\NI’m terribly impatient,{\b0}
+Dialogue: 1,0:16:32.08,0:16:34.04,Default,,0,0,0,,{\b1}so if you don’t hurry,\Nmy hand might slip...{\b0}
+Dialogue: 1,0:16:34.09,0:16:35.80,Default,,0,0,0,,{\b1}Stop, we’ll do it!{\b0}
+Dialogue: 1,0:16:35.84,0:16:37.84,Default,,0,0,0,,{\b1}[Leonardo breathes shakily]{\b0}
+Dialogue: 1,0:16:41.47,0:16:44.47,Default,,0,0,0,,{\b1}We all win!\NThanks for being a good sport.{\b0}
+Dialogue: 1,0:16:47.39,0:16:50.19,Default,,0,0,0,,{\b1}It’s all right, Saint Diana.\NYou’re safe now.{\b0}
+Dialogue: 1,0:16:55.52,0:16:56.78,Default,,0,0,0,,{\b1}[wind blowing]{\b0}
+Dialogue: 1,0:16:59.49,0:17:01.66,Default,,0,0,0,,{\b1}[TERENEZZA]\NAh, you didn’t get to hit me.{\b0}
+Dialogue: 1,0:17:01.70,0:17:04.74,Default,,0,0,0,,{\b1}Oh, well, maybe next time.{\b0}
+Dialogue: 1,0:17:09.20,0:17:11.62,Default,,0,0,0,,{\b1}-[KNIGHT 1] Damn!\N-[KNIGHT 2] They got away.{\b0}
+Dialogue: 1,0:17:11.83,0:17:13.79,Default,,0,0,0,,{\b1}[Scarlet sighs, thuds]{\b0}
+Dialogue: 1,0:17:13.88,0:17:15.04,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:17:15.09,0:17:16.21,Default,,0,0,0,,{\b1}[footsteps]{\b0}
+Dialogue: 1,0:17:17.75,0:17:21.17,Default,,0,0,0,,{\b1}[Scarlet breathes shakily]\NIs Saint Diana safe?{\b0}
+Dialogue: 1,0:17:21.22,0:17:22.47,Default,,0,0,0,,{\b1}You’re the only one here{\b0}
+Dialogue: 1,0:17:22.51,0:17:24.30,Default,,0,0,0,,{\b1}not standing\Non your own two feet.{\b0}
+Dialogue: 1,0:17:24.35,0:17:26.39,Default,,0,0,0,,{\b1}You pushed yourself\Ntoo hard again.{\b0}
+Dialogue: 1,0:17:26.43,0:17:27.81,Default,,0,0,0,,{\b1}[thuds]{\b0}
+Dialogue: 1,0:17:31.18,0:17:33.73,Default,,0,0,0,,{\b1}We can handle things\Nfrom here, my sweet.{\b0}
+Dialogue: 1,0:17:33.77,0:17:35.36,Default,,0,0,0,,{\b1}You rest now.{\b0}
+Dialogue: 1,0:17:39.32,0:17:40.69,Default,,0,0,0,,{\b1}[SCARLET] Whatever happens,{\b0}
+Dialogue: 1,0:17:40.74,0:17:44.62,Default,,0,0,0,,{\b1}promise you’ll save\Nthe last blow for me.{\b0}
+Dialogue: 1,0:17:48.37,0:17:50.41,Default,,0,0,0,,{\b1}[wind howling]{\b0}
+Dialogue: 1,0:17:56.25,0:17:57.84,Default,,0,0,0,,{\b1}Where am I?{\b0}
+Dialogue: 1,0:18:02.13,0:18:03.34,Default,,0,0,0,,{\b1}[clock clicks]{\b0}
+Dialogue: 1,0:18:03.93,0:18:05.30,Default,,0,0,0,,{\b1}[SCARLET] Uh?{\b0}
+Dialogue: 1,0:18:09.72,0:18:12.39,Default,,0,0,0,,{\b1}Welcome to the realm of time,\Nmy child.{\b0}
+Dialogue: 1,0:18:12.43,0:18:13.98,Default,,0,0,0,,{\b1}Be not afraid.{\b0}
+Dialogue: 1,0:18:14.06,0:18:16.48,Default,,0,0,0,,{\b1}I am Chronoa, God of Time.{\b0}
+Dialogue: 1,0:18:16.52,0:18:19.11,Default,,0,0,0,,{\b1}It’s been a while since\Nwe met, Scarlet.{\b0}
+Dialogue: 1,0:18:19.23,0:18:20.65,Default,,0,0,0,,{\b1}[SCARLET] We’ve met before?{\b0}
+Dialogue: 1,0:18:20.69,0:18:21.69,Default,,0,0,0,,{\b1}[CHRONOA] We have.{\b0}
+Dialogue: 1,0:18:21.74,0:18:23.57,Default,,0,0,0,,{\b1}When I gave you my blessing.{\b0}
+Dialogue: 1,0:18:23.61,0:18:26.16,Default,,0,0,0,,{\b1}But that was while\Nyou were still in the womb.{\b0}
+Dialogue: 1,0:18:26.20,0:18:28.83,Default,,0,0,0,,{\b1}It is only natural\Nyou wouldn’t remember.{\b0}
+Dialogue: 1,0:18:28.87,0:18:30.12,Default,,0,0,0,,{\b1}Oh, well,{\b0}
+Dialogue: 1,0:18:30.41,0:18:33.37,Default,,0,0,0,,{\b1}I suppose I should thank you\Nfor your generosity, my lord.{\b0}
+Dialogue: 1,0:18:33.41,0:18:34.79,Default,,0,0,0,,{\b1}[CHRONOA] I’m surprised.{\b0}
+Dialogue: 1,0:18:34.83,0:18:37.17,Default,,0,0,0,,{\b1}You’re more polite\Nthan I imagined you’d be.{\b0}
+Dialogue: 1,0:18:37.21,0:18:38.88,Default,,0,0,0,,{\b1}When I peer into your realm,{\b0}
+Dialogue: 1,0:18:38.92,0:18:41.50,Default,,0,0,0,,{\b1}I tend to see you\Nwreaking havoc down there.{\b0}
+Dialogue: 1,0:18:41.55,0:18:44.05,Default,,0,0,0,,{\b1}All for the greater good,\NI assure you.{\b0}
+Dialogue: 1,0:18:44.09,0:18:45.34,Default,,0,0,0,,{\b1}[chuckles]{\b0}
+Dialogue: 1,0:18:45.43,0:18:47.76,Default,,0,0,0,,{\b1}That is why I have\Nsummoned you here.{\b0}
+Dialogue: 1,0:18:48.01,0:18:49.18,Default,,0,0,0,,{\b1}I would like for you{\b0}
+Dialogue: 1,0:18:49.22,0:18:51.64,Default,,0,0,0,,{\b1}to help Saint Diana\Nrecover her blessing.{\b0}
+Dialogue: 1,0:18:51.68,0:18:53.85,Default,,0,0,0,,{\b1}It was stolen\Nby the Goddess Palmia{\b0}
+Dialogue: 1,0:18:53.89,0:18:55.31,Default,,0,0,0,,{\b1}and her high priestess.{\b0}
+Dialogue: 1,0:18:55.35,0:18:57.61,Default,,0,0,0,,{\b1}Uh? You mean to say,{\b0}
+Dialogue: 1,0:18:57.65,0:19:00.23,Default,,0,0,0,,{\b1}when Lady Diana\Nlost her powers last year,{\b0}
+Dialogue: 1,0:19:00.27,0:19:03.07,Default,,0,0,0,,{\b1}it was because\Nthe Goddess Palmia got involved?{\b0}
+Dialogue: 1,0:19:03.11,0:19:04.95,Default,,0,0,0,,{\b1}Yes. You see,{\b0}
+Dialogue: 1,0:19:05.53,0:19:09.45,Default,,0,0,0,,{\b1}Diana lost her blessing because\NPalmia is in love with me.{\b0}
+Dialogue: 1,0:19:11.91,0:19:13.04,Default,,0,0,0,,{\b1}Huh?{\b0}
+Dialogue: 1,0:19:13.16,0:19:16.25,Default,,0,0,0,,{\b1}She has always been\Nquite a jealous goddess.{\b0}
+Dialogue: 1,0:19:16.75,0:19:18.29,Default,,0,0,0,,{\b1}From the beginning,{\b0}
+Dialogue: 1,0:19:18.33,0:19:22.09,Default,,0,0,0,,{\b1}she never liked that I gave\Nmy blessing to humans.{\b0}
+Dialogue: 1,0:19:22.46,0:19:24.67,Default,,0,0,0,,{\b1}And when I bestowed it\Nupon you two,{\b0}
+Dialogue: 1,0:19:24.71,0:19:26.42,Default,,0,0,0,,{\b1}she took particular offense{\b0}
+Dialogue: 1,0:19:26.47,0:19:29.47,Default,,0,0,0,,{\b1}and sought to relieve\NDiana of her power.{\b0}
+Dialogue: 1,0:19:30.39,0:19:32.64,Default,,0,0,0,,{\b1}However, as gods,{\b0}
+Dialogue: 1,0:19:32.68,0:19:35.02,Default,,0,0,0,,{\b1}we are forbidden\Nfrom directly interfering{\b0}
+Dialogue: 1,0:19:35.06,0:19:36.27,Default,,0,0,0,,{\b1}with the mortal realm.{\b0}
+Dialogue: 1,0:19:36.85,0:19:40.65,Default,,0,0,0,,{\b1}So she opted\Nto use a pawn, instead.{\b0}
+Dialogue: 1,0:19:40.77,0:19:44.57,Default,,0,0,0,,{\b1}This pawn Palmia is using,\Nthat would be Terenezza,{\b0}
+Dialogue: 1,0:19:44.61,0:19:46.61,Default,,0,0,0,,{\b1}-I assume?\N-That is correct.{\b0}
+Dialogue: 1,0:19:47.03,0:19:50.70,Default,,0,0,0,,{\b1}Palmia created a being\Nto not only wield her blessing,{\b0}
+Dialogue: 1,0:19:50.91,0:19:53.33,Default,,0,0,0,,{\b1}but to manifest\Nher power as a goddess{\b0}
+Dialogue: 1,0:19:53.37,0:19:54.95,Default,,0,0,0,,{\b1}in the mortal realm.{\b0}
+Dialogue: 1,0:19:55.58,0:19:58.41,Default,,0,0,0,,{\b1}So she took a small part\Nof her divine body,{\b0}
+Dialogue: 1,0:19:58.46,0:20:01.75,Default,,0,0,0,,{\b1}and used it to fashion\Na vessel in her image.{\b0}
+Dialogue: 1,0:20:02.34,0:20:03.46,Default,,0,0,0,,{\b1}However,{\b0}
+Dialogue: 1,0:20:03.50,0:20:05.42,Default,,0,0,0,,{\b1}even a goddess is not capable{\b0}
+Dialogue: 1,0:20:05.46,0:20:07.51,Default,,0,0,0,,{\b1}of creating a soul\Nfrom nothing.{\b0}
+Dialogue: 1,0:20:08.05,0:20:09.76,Default,,0,0,0,,{\b1}Therefore...{\b0}
+Dialogue: 1,0:20:20.86,0:20:22.65,Default,,0,0,0,,{\b1}[screaming]{\b0}
+Dialogue: 1,0:20:24.69,0:20:26.99,Default,,0,0,0,,{\b1}[CHRONOA] She plucked one\Nfrom another world,{\b0}
+Dialogue: 1,0:20:27.03,0:20:28.49,Default,,0,0,0,,{\b1}to dwell in her vessel.{\b0}
+Dialogue: 1,0:20:29.11,0:20:32.16,Default,,0,0,0,,{\b1}The girl’s name\Nwas Teresa Himemiya.{\b0}
+Dialogue: 1,0:20:33.08,0:20:37.16,Default,,0,0,0,,{\b1}She is Palmia’s proxy,\Nin body and soul.{\b0}
+Dialogue: 1,0:20:37.70,0:20:39.37,Default,,0,0,0,,{\b1}Using her proxy,{\b0}
+Dialogue: 1,0:20:39.41,0:20:42.96,Default,,0,0,0,,{\b1}she seeks to undermine those\Nwho have received my blessing,{\b0}
+Dialogue: 1,0:20:43.00,0:20:44.84,Default,,0,0,0,,{\b1}you and Diana,{\b0}
+Dialogue: 1,0:20:44.88,0:20:47.55,Default,,0,0,0,,{\b1}and destroy\Nthe Kingdom of Pallistan,{\b0}
+Dialogue: 1,0:20:47.59,0:20:49.51,Default,,0,0,0,,{\b1}which you strive to protect.{\b0}
+Dialogue: 1,0:20:49.55,0:20:51.89,Default,,0,0,0,,{\b1}[SCARLET] For such a selfish,\Nabsurd reason{\b0}
+Dialogue: 1,0:20:52.18,0:20:54.35,Default,,0,0,0,,{\b1}she made Lady Diana suffer{\b0}
+Dialogue: 1,0:20:54.39,0:20:57.02,Default,,0,0,0,,{\b1}and put our entire kingdom\Nin danger.{\b0}
+Dialogue: 1,0:20:57.77,0:21:01.39,Default,,0,0,0,,{\b1}If you ask me, this goddess\Nsounds like a real bitch.{\b0}
+Dialogue: 1,0:21:01.98,0:21:04.44,Default,,0,0,0,,{\b1}“Bitch,” indeed.\NThis is for you.{\b0}
+Dialogue: 1,0:21:06.86,0:21:08.07,Default,,0,0,0,,{\b1}What is it?{\b0}
+Dialogue: 1,0:21:09.57,0:21:11.74,Default,,0,0,0,,{\b1}[CHRONOA]\NThe Time God's pocket watch.{\b0}
+Dialogue: 1,0:21:12.28,0:21:15.33,Default,,0,0,0,,{\b1}If you brandish this\Nbefore the Priestess of Palmia,{\b0}
+Dialogue: 1,0:21:15.37,0:21:17.70,Default,,0,0,0,,{\b1}it will allow you\Nto retrieve Diana’s power.{\b0}
+Dialogue: 1,0:21:17.74,0:21:18.75,Default,,0,0,0,,{\b1}[gasps]{\b0}
+Dialogue: 1,0:21:19.00,0:21:20.96,Default,,0,0,0,,{\b1}And now, another gift.{\b0}
+Dialogue: 1,0:21:26.84,0:21:28.50,Default,,0,0,0,,{\b1}[SCARLET] This feeling...{\b0}
+Dialogue: 1,0:21:28.55,0:21:31.47,Default,,0,0,0,,{\b1}I have enhanced your blessing\Nas much as I am able.{\b0}
+Dialogue: 1,0:21:31.51,0:21:33.68,Default,,0,0,0,,{\b1}Would you like to try\Nyour new powers?{\b0}
+Dialogue: 1,0:21:34.14,0:21:35.35,Default,,0,0,0,,{\b1}On what?{\b0}
+Dialogue: 1,0:21:35.39,0:21:36.60,Default,,0,0,0,,{\b1}Glad you asked.{\b0}
+Dialogue: 1,0:21:36.81,0:21:40.23,Default,,0,0,0,,{\b1}There's a rather popular item\Nin Pallistan these days.{\b0}
+Dialogue: 1,0:21:44.61,0:21:47.44,Default,,0,0,0,,{\b1}Your generosity is appreciated,\Nbenevolent one.{\b0}
+Dialogue: 1,0:21:47.48,0:21:49.03,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:21:54.49,0:21:56.20,Default,,0,0,0,,{\b1}These will have to do for now,{\b0}
+Dialogue: 1,0:21:56.24,0:21:58.08,Default,,0,0,0,,{\b1}but I can’t wait to get back\Nin the kitchen{\b0}
+Dialogue: 1,0:21:58.12,0:21:59.87,Default,,0,0,0,,{\b1}and tenderize some real meat!{\b0}
+Dialogue: 1,0:22:00.29,0:22:02.75,Default,,0,0,0,,{\b1}[♪ closing theme song playing]{\b0}
+
+ 
